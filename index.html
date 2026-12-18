@@ -1,120 +1,207 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teena Arora | Portfolio</title>
+
+    <meta name="description"
+        content="Teena Arora — UI/UX Designer and Developer creating intuitive digital experiences and functional web applications.">
+
+    <meta name="theme-color" content="#080D1B">
+
+    <title>Teena Arora | UI/UX Designer & Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
     <!-- NAVBAR -->
-    <nav>
+    <nav id="navbar">
 
-        <h2 class="logo">Teena Arora</h2>
+        <a href="#home" class="logo">Teena Arora<span>.</span></a>
 
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#design">Design</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
+        <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+
         </ul>
 
     </nav>
 
+
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="home">
 
         <div class="hero-left">
 
             <p class="small-text">
-                Developer • Graphic Designer
+                UI/UX Designer & Developer
             </p>
 
-            <h1 id="hero-title">
-                Developer by Logic.<br>
+            <h1>
+                Developer by Logic.
+                <br>
                 <span>Designer by Heart.</span>
             </h1>
 
             <p class="hero-desc">
-                I build websites, create user experiences, and design
-                visual content that combines creativity with technology.
-                Passionate about development, UI/UX, and graphic design.
+                I design intuitive, user-centred digital experiences
+                and transform ideas into functional web applications.
+                Passionate about combining design thinking,
+                creativity and technology to build meaningful products.
             </p>
 
+            <!-- HERO BUTTONS -->
             <div class="hero-buttons">
 
                 <a href="#projects" class="btn">
-                    View Work
+                    Explore My Work
                 </a>
 
-                <a href="Teena_CV.pdf" class="btn-outline" download>
+                <a href="TeenaArora_CV.pdf"
+                    class="btn-outline"
+                    download="Teena_Arora_Resume.pdf">
+
                     Download Resume
+
                 </a>
 
             </div>
 
+
+            <!-- SOCIAL LINKS -->
             <div class="socials">
 
-    <a href="https://linkedin.com/in/arora-teena" target="_blank">
-        LinkedIn
-    </a>
+                <a href="https://linkedin.com/in/arora-teena"
+                    target="_blank"
+                    rel="noopener noreferrer">
 
-    <a href="https://github.com/arora-teena" target="_blank">
-        GitHub
-    </a>
+                    LinkedIn ↗
 
-    <a href="https://www.instagram.com/tee._.creates_" target="_blank">
-        Instagram
-    </a>
+                </a>
 
-</div>
+                <a href="https://github.com/arora-teena"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </div>
 
         </div>
 
-        <div class="hero-right">
 
-            <img src="images/teena.png"
-                alt="Teena Arora"
-                class="profile-img">
+        <!-- INSTAGRAM BRAND CARD -->
+        <div class="hero-right instagram-wrapper">
 
-            <div class="floating-card">
+            <a href="https://www.instagram.com/tee._.creates_/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="floating-card instagram-card"
+                aria-label="Visit tee._.creates_ on Instagram">
 
-                <img src="image.png" alt="Logo">
+                <img src="images/image.png"
+                    alt="tee._.creates logo">
 
                 <div>
                     <h4>tee._.creates</h4>
-                    <p>Graphic Design Portfolio</p>
+                    <p>UI/UX Designer · Instagram ↗</p>
                 </div>
 
-            </div>
+            </a>
 
         </div>
 
     </section>
 
-    <!-- ABOUT -->
-    <section id="about">
 
-        <h2 class="section-title">
-            About Me
-        </h2>
+    <!-- ABOUT -->
+    <section id="about" class="about reveal">
+
+        <h2 class="section-title">About Me</h2>
 
         <div class="about-content">
 
             <p>
-                I'm a Computer Applications student at
-                Mody University of Science and Technology.
-                I enjoy solving problems through code and
-                creating visually engaging digital experiences.
+                I'm a Computer Applications graduate with a strong
+                interest in UI/UX design and frontend development.
+
+                I enjoy understanding user needs, exploring design
+                solutions and creating clean, intuitive interfaces
+                that make digital experiences simpler and more effective.
+
+                With a foundation in programming and web technologies,
+                I bring both design thinking and technical understanding
+                to the products I work on.
+
+                I believe great digital products are built where
+                creativity, usability and technology come together.
             </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="about reveal">
+
+        <h2 class="section-title">Skills & Expertise</h2>
+
+        <div class="about-content">
+
+            <h3>UI/UX Design</h3>
+
+            <div class="skills">
+
+                <span>UI Design</span>
+                <span>UX Design</span>
+                <span>Wireframing</span>
+                <span>Prototyping</span>
+                <span>User Research</span>
+                <span>Responsive Design</span>
+                <span>Design Systems</span>
+                <span>Figma</span>
+
+            </div>
+
+
+            <h3>Development</h3>
 
             <div class="skills">
 
@@ -125,9 +212,18 @@
                 <span>C++</span>
                 <span>Java</span>
                 <span>Python</span>
-                <span>UI/UX</span>
+                <span>Firebase</span>
+                <span>GitHub</span>
+
+            </div>
+
+
+            <h3>Creative Tools</h3>
+
+            <div class="skills">
+
                 <span>Canva</span>
-                <span>Figma</span>
+                <span>Visual Design</span>
 
             </div>
 
@@ -135,126 +231,234 @@
 
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
 
-        <h2 class="section-title">
-            Projects
-        </h2>
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Selected Projects</h2>
+
+        <p class="design-text">
+            A collection of digital products and applications
+            showcasing my approach to design, development
+            and problem-solving.
+        </p>
+
 
         <div class="project-grid">
 
-            <div class="project-card">
+            <!-- PROJECT 1 -->
+            <article class="project-card reveal">
 
-                <span class="tag">Python</span>
+                <span class="tag">Web Application</span>
 
-                <h3>E-Voting System</h3>
+                <h3>SplitEasy</h3>
 
                 <p>
-                    Secure voting system with voter validation,
-                    vote protection and result generation.
+                    An expense-sharing web application designed to
+                    simplify group expense management, bill splitting
+                    and tracking shared payments.
                 </p>
 
-            </div>
+            </article>
 
-            <div class="project-card">
+
+            <!-- PROJECT 2 -->
+            <article class="project-card reveal">
+
+                <span class="tag">Android Development</span>
+
+                <h3>Laundry Slip Generator</h3>
+
+                <p>
+                    An Android application developed to create,
+                    generate and manage digital laundry slips
+                    and customer records.
+                </p>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+            <article class="project-card reveal">
+
+                <span class="tag">UI/UX & Development</span>
+
+                <h3>ACM-W Membership Portal</h3>
+
+                <p>
+                    A membership portal developed to manage
+                    registrations and streamline the student
+                    chapter's membership process.
+                </p>
+
+            </article>
+
+
+            <!-- PROJECT 4 -->
+            <article class="project-card reveal">
+
+                <span class="tag">AI & Healthcare</span>
+
+                <h3>SmartPill Bharat</h3>
+
+                <p>
+                    An AI-powered healthcare concept focused on
+                    early diagnosis and improving accessibility
+                    through technology.
+                </p>
+
+            </article>
+
+
+            <!-- PROJECT 5 -->
+            <article class="project-card reveal">
 
                 <span class="tag">Java</span>
 
-                <h3>2-D Car Racing Game</h3>
+                <h3>2D Car Racing Game</h3>
 
                 <p>
-                    Interactive racing game built using Java
-                    with score tracking and game logic.
+                    An interactive 2D racing game developed
+                    using Java, focusing on game logic,
+                    movement and user interaction.
                 </p>
 
-            </div>
+            </article>
 
-            <div class="project-card">
 
-                <span class="tag">C++</span>
+            <!-- PROJECT 6 -->
+            <article class="project-card reveal">
 
-                <h3>Photoelectric Simulation</h3>
+                <span class="tag">C++ | Simulation</span>
+
+                <h3>Photoelectric Effect Simulation</h3>
 
                 <p>
-                    OOP-based simulation for photoelectric effect
-                    calculations and visualization.
+                    An interactive physics simulation implementing
+                    object-oriented programming concepts to
+                    demonstrate electron energy and calculations.
                 </p>
 
-            </div>
+            </article>
+
+
+            <!-- PROJECT 7 -->
+            <article class="project-card reveal">
+
+                <span class="tag">Python</span>
+
+                <h3>E-Voting Machine</h3>
+
+                <p>
+                    A Python-based electronic voting system featuring
+                    voter authentication, duplicate-vote prevention,
+                    automated vote counting and result generation.
+                </p>
+
+            </article>
 
         </div>
 
     </section>
 
-    <!-- DESIGN -->
-    <section id="design">
 
-        <h2 class="section-title">
-            Graphic Design
-        </h2>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience reveal">
 
-        <p class="design-text">
-            Creative work including social media posts,
-            event posters, branding designs and UI concepts.
-        </p>
+        <h2 class="section-title">Experience & Leadership</h2>
 
-        <div class="design-grid">
+        <div class="experience-grid">
 
-            <div class="design-card">
+            <!-- EXPERIENCE 1 -->
+            <article class="exp-card">
 
-                <div class="design-content">
+                <h3>UI/UX Design Intern</h3>
 
-                    <h3>Social Media Designs</h3>
+                <p>
+                    Working on user-centred interfaces,
+                    dashboard experiences, responsive layouts
+                    and improving usability across digital products.
+                </p>
 
-                    <p>
-                        Instagram creatives and promotional
-                        content created using Canva.
-                    </p>
+            </article>
 
-                </div>
 
-            </div>
+            <!-- EXPERIENCE 2 -->
+            <article class="exp-card">
 
-            <div class="design-card">
+                <h3>Vice Chairperson</h3>
 
-                <div class="design-content">
+                <p>
+                    ACM-W Student Chapter,
+                    Mody University.
+                </p>
 
-                    <h3>UI/UX Concepts</h3>
+            </article>
 
-                    <p>
-                        Wireframes and interface designs
-                        created using Figma.
-                    </p>
 
-                </div>
+            <!-- EXPERIENCE 3 -->
+            <article class="exp-card">
 
-            </div>
+                <h3>Executive Editorial Member</h3>
 
-            <div class="design-card">
+                <p>
+                    IEEE Student Branch,
+                    Mody University.
+                </p>
 
-                <div class="design-content">
+            </article>
 
-                    <h3>Branding & Posters</h3>
 
-                    <p>
-                        Event posters, branding materials,
-                        and visual identity work.
-                    </p>
+            <!-- EXPERIENCE 4 -->
+            <article class="exp-card">
 
-                </div>
+                <h3>Technical Writer</h3>
 
-            </div>
+                <p>
+                    Enginium Technical Club,
+                    Mody University.
+                </p>
+
+            </article>
+
+
+            <!-- EXPERIENCE 5 -->
+            <article class="exp-card">
+
+                <h3>Graphic Design Trainer</h3>
+
+                <p>
+                    Technoryx — mentoring students in
+                    creative tools and visual communication.
+                </p>
+
+            </article>
 
         </div>
+
+    </section>
+
+
+    <!-- CREATIVE DESIGN -->
+    <section id="design" class="design-section reveal">
+
+        <h2 class="section-title">Beyond UI/UX</h2>
+
+        <p class="design-text">
+            I also enjoy exploring visual creativity through
+            branding, social media creatives and poster design.
+            These creative explorations complement my approach
+            to digital product design.
+        </p>
 
         <div class="drive-btn-container">
 
             <a href="https://drive.google.com/drive/folders/1Y6uIswg-OMajrqJrYDcvtEkteUbc-dIx"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="drive-btn">
 
-                View Full Design Portfolio
+                Explore Creative Work ↗
 
             </a>
 
@@ -262,71 +466,57 @@
 
     </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience">
-
-        <h2 class="section-title">
-            Leadership & Experience
-        </h2>
-
-        <div class="experience-grid">
-
-            <div class="exp-card">
-                <h3>Vice Chairperson</h3>
-                <p>ACM-W Student Chapter, MUST</p>
-            </div>
-
-            <div class="exp-card">
-                <h3>Executive Editorial Member</h3>
-                <p>IEEE Student Branch, MUST</p>
-            </div>
-
-            <div class="exp-card">
-                <h3>Graphic Design Trainer</h3>
-                <p>Technoryx</p>
-            </div>
-
-        </div>
-
-    </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="contact">
+    <section id="contact" class="contact reveal">
 
         <h2 class="section-title">
-            Let's Connect
+            Let's Create Something Together
         </h2>
 
         <p class="contact-text">
-            Open to internships, collaborations,
-            and creative opportunities.
+            Open to UI/UX design opportunities, collaborations,
+            exciting projects and meaningful conversations.
         </p>
 
         <div class="contact-box">
 
             <a href="mailto:arorateena2021@gmail.com">
-                Email
-            </a>
-
-            <a href="https://linkedin.com/in/arora-teena"
-                target="_blank">
-                LinkedIn
-            </a>
-
-            <a href="https://github.com/arora-teena"
-                target="_blank">
-                GitHub
-            </a>
-            <a href="https://www.instagram.com/tee._.creates_"
-            target="_blank">
-            Instagram
+                arorateena2021@gmail.com ↗
             </a>
 
         </div>
 
     </section>
 
-    <script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            Designed & Built by Teena Arora
+        </p>
+
+        <p>
+            © <span id="currentYear"></span> All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop"
+        class="back-to-top"
+        aria-label="Back to top"
+        title="Back to top">
+
+        ↑
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
 
 </body>
 
